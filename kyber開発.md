@@ -40,6 +40,8 @@ node feeHandler.js --privateKeyFile "key" --configPath '../deployment_kovan.json
 例: 
 
 ```
+truffle test
+
 truffle test test/expectedRate.js
 ```
 
