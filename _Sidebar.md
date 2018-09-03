@@ -10,6 +10,8 @@
 **[Dex-atomic-swap](./dex-atomic-swap)**
 
 - [Kyber](./kyber)
+- [ShapeShift](./shapeShift)
+- [Changelly](./changelly)
 
 
 **[Dex](./dex)**
