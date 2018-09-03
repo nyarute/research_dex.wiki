@@ -27,6 +27,12 @@ build/contractsでコンパイルされた内容を見る
   - node checkRatesAndBalances.js k kovan.json
   - 引数指定理解できてなし
 
+feeHandler
+
+```
+node feeHandler.js --privateKeyFile --configPath
+```
+
 ## Dappsとの連携方法
 
 ###
