@@ -14,8 +14,12 @@ truffle migrate
 truffle console
 ```
 
-Contract
+#### Contract
+
+build/contractsでコンパイルされた内容を見る
 
 - TestToken
 
 ## Dappsとの連携方法
+
+###
