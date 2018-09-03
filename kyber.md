@@ -36,6 +36,8 @@ KyberのSmart Contractsには
 
 
 - https://developer.kyber.network/docs/ArchitectureOverview
+  - ここのアーキテクチャを理解しておけばKyberの大体の処理内容は把握できるかと
+
 - https://developer.kyber.network/docs/APIs
 
 ### faq 
