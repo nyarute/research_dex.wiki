@@ -14,9 +14,9 @@
 **[Dex-atomic-swap](./dex-atomic-swap)**
 
 - [Kyber](./kyber)
-- [ShapeShift](./shapeShift)
+- [ShapeShift](./shapeshift)
 - [Changelly](./changelly)
-
+- [OasisDirect](./oasisdirect)
 
 **[Dex](./dex)**
 
