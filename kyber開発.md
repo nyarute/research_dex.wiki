@@ -35,6 +35,14 @@ feeの各種処理(sendメイン)を行うスクリプト
 node feeHandler.js --privateKeyFile "key" --configPath '../deployment_kovan.json'
 ```
 
+### Test
+
+例: 
+
+```
+truffle test test/expectedRate.js
+```
+
 ## Dappsとの連携方法
 
 ###
