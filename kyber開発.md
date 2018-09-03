@@ -7,7 +7,7 @@ Solidityのバージョンは　0.4.18
 - https://github.com/KyberNetwork/smart-contracts
 - https://developer.kyber.network/docs/ReservesGuide
 
-### 実験
+## 実験
 
 ```
 truffle compile
@@ -15,13 +15,13 @@ truffle migrate
 truffle console
 ```
 
-#### Contract
+### Contract
 
 build/contractsでコンパイルされた内容を見る
 
 - TestToken
 
-#### scripts
+### scripts
 
 - debugScripts/checkRatesAndBalances.js
   - node checkRatesAndBalances.js k kovan.json
