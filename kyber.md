@@ -6,7 +6,36 @@ Our liquidity network allows both open contribution of liquidity from token hold
 
 ### Smart Contracts
 
+KyberのSmart Contractsには
 
-### dapps
+
+- KyberNetwork
+  - KyberReserveのマネージャー
+
+- KyberReserve
+  - 各種トークンのliquidity poolの管理と、変換レートを管理するためのもの
+
+- KyberNetworkProxy
+  - dappsなどからKyberのsmart contractsを呼び出すための中継役
+
+- VolumeImbalanceRecorder
+  - 謎
+
+- ExpectedRate
+  - 予想される変換レート
+
+- ConversionRates
+  - 変換レート
+
+- SanityRates
+  - Sanityとは正気の意味
+  - 変換レートのボラリティの調整？
+
+- FeeBurner
+  - トランザクションの手数料をリザーブマネージャーやウォレットなどに分配するときに利用する
+
+
+- https://developer.kyber.network/docs/ArchitectureOverview
+- https://developer.kyber.network/docs/APIs
 
 ### faq 
