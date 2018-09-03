@@ -9,3 +9,7 @@
 $ cd /usr/local/lib/node_modules/truffle
 $ npm install solc@0.4.18
 ```
+
+```
+truffle versionには反映されないので注意？
+```
