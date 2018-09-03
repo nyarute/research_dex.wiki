@@ -6,6 +6,6 @@
   - truffleのsolidity version指定方法
 
 ```
-$ cd /usr/local/bin/truffle
+$ cd /usr/local/lib/node_modules/truffle
 $ npm install solc@0.4.18
 ```
