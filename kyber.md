@@ -47,3 +47,7 @@ KyberのSmart Contractsには
 - https://developer.kyber.network/docs/APIs
 
 ### faq 
+
+### link
+
+- [Kyberの利用方法]
