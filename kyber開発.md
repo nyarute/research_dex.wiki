@@ -24,6 +24,7 @@ build/contractsでコンパイルされた内容を見る
 
 - debugScripts/checkRatesAndBalances.js
   - node checkRatesAndBalances.js k kovan.json
+  - 引数指定理解できてなし
 
 ## Dappsとの連携方法
 
