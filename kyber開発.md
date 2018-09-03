@@ -37,6 +37,12 @@ feeの各種処理(sendメイン)を行うスクリプト
 node feeHandler.js --privateKeyFile "key" --configPath '../deployment_kovan.json'
 ```
 
+deployToken
+
+```
+node deployToken.js --gasPriceGwei=50000 --rpcUrl=http://127.0.0.1:8545
+```
+
 ### Test
 
 実行方法
