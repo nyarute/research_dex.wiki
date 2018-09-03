@@ -7,6 +7,10 @@
 
 **[Dex関連プロジェクト](./dex関連プロジェクト)**
 
+- [Kyber](./kyber)
+- [EtherDelta](./etherdelta)
+- [ForkDelta](./forkdelta)
+
 **[Dex-atomic-swap](./dex-atomic-swap)**
 
 - [Kyber](./kyber)
