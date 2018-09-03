@@ -4,7 +4,8 @@
 
 Solidityのバージョンは　0.4.18
 
-https://github.com/KyberNetwork/smart-contracts
+- https://github.com/KyberNetwork/smart-contracts
+- https://developer.kyber.network/docs/ReservesGuide
 
 ### 実験
 
