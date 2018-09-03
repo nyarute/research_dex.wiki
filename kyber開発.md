@@ -29,8 +29,10 @@ build/contractsでコンパイルされた内容を見る
 
 feeHandler
 
+feeの各種処理(sendメイン)を行うスクリプト
+
 ```
-node feeHandler.js --privateKeyFile --configPath
+node feeHandler.js --privateKeyFile "key" --configPath '../deployment_kovan.json'
 ```
 
 ## Dappsとの連携方法
