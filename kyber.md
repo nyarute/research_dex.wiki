@@ -50,4 +50,4 @@ KyberのSmart Contractsには
 
 ### link
 
-- [Kyberの利用方法]
+- [Kyberの利用方法](./Kyberの利用方法)
