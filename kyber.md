@@ -17,12 +17,14 @@ KyberのSmart Contractsには
 
 - KyberNetworkProxy
   - dappsなどからKyberのsmart contractsを呼び出すための中継役
+  - trade, getExpectedRateあたりの関数を呼び出す
 
 - VolumeImbalanceRecorder
   - 謎
 
 - ExpectedRate
   - 予想される変換レート
+  - dappで予想価格を表示する時などに利用される
 
 - ConversionRates
   - 変換レート
