@@ -39,6 +39,8 @@ node feeHandler.js --privateKeyFile "key" --configPath '../deployment_kovan.json
 
 ### Test
 
+実行方法
+
 例: 
 
 ```
