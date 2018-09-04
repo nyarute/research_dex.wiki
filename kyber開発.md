@@ -64,6 +64,18 @@ token OMG address 0x716DFF03eD22ebcdE3820d83b04AF6066ceE07C2
 token SALT address 0xbB188F1750BdC57Db86dfe522ad2697123fA000B
 token SNT address 0xA2d6416Ab3cFACAF5014D7C3B77b696bd1A2F288
 ```
+#### deploy
+
+```js
+node deployer.js --gas-price-gwei 30  --config-path="./deployment_script_input_kovan.json"  --rpc-url https://ropsten.infura.io --print-private-key true
+privateKey 0xbbde51d444185dd7a2cb6648d3ace322729e9d7edfa2ceefcabd240090d2964e
+from 0x0b0bb7dE2263a2aEf3439f103FF5C6f7Bc376Ef7
+nonce 0
+chainId 3
+starting compilation
+finished compilation
+waiting for balance to account 0x0b0bb7dE2263a2aEf3439f103FF5C6f7Bc376Ef7
+```
 
 ### Test
 
