@@ -118,3 +118,4 @@ truffle test test/expectedRate.js
 ## link 
 
 - [Kyberのスマコン運用方法](./Kyberのスマコン運用方法)
+- [Kyberのスマコンのデプロイ内容](./Kyberのスマコンのデプロイ内容)
