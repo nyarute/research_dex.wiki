@@ -39,6 +39,8 @@ node feeHandler.js --privateKeyFile "key" --configPath '../deployment_kovan.json
 
 #### deployToken
 
+adminの値を変更しておく必要がある
+
 ```
 node deployToken.js --gasPriceGwei=50000 --rpcUrl=http://127.0.0.1:8545
 ```
@@ -84,6 +86,13 @@ chainId 3
 starting compilation
 finished compilation
 waiting for balance to account 0x0b0bb7dE2263a2aEf3439f103FF5C6f7Bc376Ef7
+```
+#### FAQ
+
+```
+deployer v2 was for upgrading exisiting deployment of our v1 contracts. so it deploys a the subset of contracts that changed from v1 to v2.
+
+deployer.js deploys the whole group of contracts.
 ```
 
 ### Test
