@@ -9,7 +9,7 @@ truffle@4.0.1
 - https://github.com/KyberNetwork/smart-contracts
 - https://developer.kyber.network/docs/ReservesGuide
 
-## 実験
+### 実験
 
 ```
 truffle compile
@@ -64,6 +64,15 @@ token OMG address 0x716DFF03eD22ebcdE3820d83b04AF6066ceE07C2
 token SALT address 0xbB188F1750BdC57Db86dfe522ad2697123fA000B
 token SNT address 0xA2d6416Ab3cFACAF5014D7C3B77b696bd1A2F288
 ```
+
+#### deployTokenv2
+
+admin用の設定は変更しておくこと
+
+```
+node deployerv2.js --gas-price-gwei 30  --config-path="./v2_ropsten.json"  --rpc-url https://ropsten.infura.io --print-private-key true
+```
+
 #### deploy
 
 ```js
