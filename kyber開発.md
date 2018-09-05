@@ -109,4 +109,6 @@ truffle test test/expectedRate.js
 
 ## Dappsとの連携方法
 
-###
+## link 
+
+- [Kyberのスマコン運用方法](./Kyberのスマコン運用方法)
