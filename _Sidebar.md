@@ -20,6 +20,10 @@
 
 **[Dex](./dex)**
 
+**[Wallet](./wallet)**
+
+- [Wallet検討](./Wallet検討)
+
 **[開発](./開発)**
 
 - [truffle](./truffle)
