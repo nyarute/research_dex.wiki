@@ -22,6 +22,8 @@ Test Network上のスマコンの内容を見て、運営方法やデプロイ�
 - 0xcd2FC6Cf44aAC607771f7FBbE51E388CE1044408
   - 10 txns
 
+外部からtoken transfer処理あり
+
 ### ConversionRates
 
 - 0xEddEeC7f5da5df29722D3252FC542E77D115a378
