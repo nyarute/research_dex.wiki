@@ -75,6 +75,12 @@ admin用の設定は変更しておくこと
 node deployerv2.js --gas-price-gwei 30  --config-path="./v2_ropsten.json"  --rpc-url https://ropsten.infura.io --print-private-key true
 ```
 
+#### deploy test scripts
+
+```
+truffle test scripts/deployment.js
+```
+
 #### deploy
 
 ```js
