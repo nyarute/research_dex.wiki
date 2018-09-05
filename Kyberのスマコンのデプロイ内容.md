@@ -37,17 +37,24 @@ Test Network上のスマコンの内容を見て、運営方法やデプロイ�
 
 9 txns
 
+Contract Creationから変化なし
+
+
 ### FeeBurner
 
 0x742D26b77b28B785E56751c3B201De03CE4836EE
 
 8 txns
 
+Contract Creationから変化なし
+
 ### WhiteList
 
 0x40B4C521d52E744E0fB6DaEF72BE37D4E99E2D2A
 
 7 txns
+
+Contract Creationから変化なし
 
 ### Contract Creator
 
