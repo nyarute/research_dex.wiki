@@ -19,8 +19,10 @@ Dexを開発するにあたって必要となる開発プランを検討するe
 
 - Wallet　App 開発
   - 例えばImTokenのようなKyberや0xを組み込んだWalletを開発すると便利そう
+  - Instant Exchange(IEX)機能を導入したWallet
   - 実際にアプリがあるとないとでは、ユーザーの食いつき度合いが違いそう
   - https://token.im/
+  - https://support.token.im/hc/en-us/articles/360002092513-How-to-use-Instant-Exchange-IEX-
 
 - Web Wallet開発
   - MewやMyCryptoを改造したものを作成してはどうか
