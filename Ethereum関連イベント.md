@@ -9,3 +9,4 @@
 - https://ethglobal.co/
   - The World's Largest Ethereum Hackathon Organization
   - https://twitter.com/ethgloba
+  - https://github.com/ethglobal
